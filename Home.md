@@ -19,6 +19,7 @@ A Database for a Research Inventory in the Hudson/Mohawk Watershed
 
 ### Learn
 * **Lynda(Learn PHP and MySQL):** http://www.lynda.com/MySQL-tutorials/PHP-MySQL-Essential-Training/119003-2.html
+
 Pace Students can access for free.
 When logging in, go to Organization, type Pace.edu. It'll take you to a login page where you can type your pace user login details and it'll take you to the website.
 
